@@ -1,0 +1,740 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "CE7",
+      "level": 1,
+      "items": "[\"math\",\"arabic\",\"french\",\"science\",\"islamic\",\"arts\",\"social\"]"
+    },
+    {
+      "id": 2,
+      "name": "CE6",
+      "level": 2,
+      "items": "[\"math\",\"arabic\",\"french\",\"science\",\"amazigh\",\"islamic\",\"arts\",\"sport\",\"life\",\"social\"]"
+    },
+    {
+      "id": 3,
+      "name": "CE5",
+      "level": 3,
+      "items": "[\"math\",\"arabic\",\"french\",\"science\",\"amazigh\",\"islamic\",\"arts\",\"sport\",\"life\",\"social\"]"
+    },
+    {
+      "id": 4,
+      "name": "CE8",
+      "level": 4,
+      "items": "[\"math\",\"arabic\",\"french\",\"science\",\"amazigh\",\"islamic\",\"arts\",\"sport\",\"life\",\"social\"]"
+    }
+  ],
+  "accounts": [
+    {
+      "id": 1,
+      "name": "yahya belbadaoui",
+      "role": "admin",
+      "info": "{}",
+      "login": "admin.demo"
+    },
+    {
+      "id": 2,
+      "name": "Amine Anflouss",
+      "role": "student",
+      "info": "{\"classId\":1}",
+      "login": "eleve.demo"
+    },
+    {
+      "id": 3,
+      "name": "Sanba Moad",
+      "role": "teacher",
+      "info": "{\"teachingAssignments\":[{\"subject\":\"math\",\"classes\":[1]},{\"subject\":\"french\",\"classes\":[1]}]}",
+      "login": "prof.demo"
+    },
+    {
+      "id": 4,
+      "name": "Abdsessamad LAMZAHAR",
+      "role": "parent",
+      "info": "{\"children\":[2]}",
+      "login": "parent.demo"
+    }
+  ],
+  "steps": [
+    {
+      "id": "996e0f8c-5bbe-4326-871f-412fb6d9ca9e",
+      "class_id": 1,
+      "subject": "french",
+      "parent_id": null,
+      "position": 1,
+      "title": "Conjuguaison",
+      "content": "",
+      "quiz": null
+    },
+    {
+      "id": "6a69ab0e-aa9a-448f-bed0-58aa1f40e28c",
+      "class_id": 1,
+      "subject": "french",
+      "parent_id": "996e0f8c-5bbe-4326-871f-412fb6d9ca9e",
+      "position": 1,
+      "title": "Passé composée",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Quel auxiliaire utilise-t-on pour former le passé composé du verbe « manger » ?",
+          "options": [
+            "avoir",
+            "être",
+            "aller"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Au passé composé avec l’auxiliaire « être », comment s’accorde le participe passé pour « elle est allée » ?",
+          "options": [
+            "allée",
+            "allé",
+            "allés"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Complétez la phrase négative : « Nous n’avons pas … le travail. »",
+          "options": [
+            "finis",
+            "fini",
+            "finie"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Quel est le participe passé irrégulier du verbe « voir » ?",
+          "options": [
+            "vois",
+            "vue",
+            "vu"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Choisissez la phrase correcte au passé composé avec l’indicateur de temps « hier » :",
+          "options": [
+            "Hier, je mange une pomme.",
+            "Hier, j’ai mangé une pomme.",
+            "Hier, je vais manger une pomme."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "2184a844-bd2f-444c-8a86-b95cb10ce2a4",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": null,
+      "position": 1,
+      "title": "Fractions",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Quel est le résultat de 12,5 − 3,75 ?",
+          "options": [
+            "9,25",
+            "8,75",
+            "8,25",
+            "9,75"
+          ],
+          "answer": 1,
+          "points": 4
+        },
+        {
+          "question": "Une tablette est partagée en 8 carrés égaux. Lina en mange 3. Quelle fraction de la tablette reste-t-il ?",
+          "options": [
+            "3/8",
+            "3/5",
+            "5/8",
+            "5/3"
+          ],
+          "answer": 2,
+          "points": 4
+        },
+        {
+          "question": "Quelle est la forme irréductible de 24/36 ?",
+          "options": [
+            "2/3",
+            "3/4",
+            "4/9",
+            "3/2"
+          ],
+          "answer": 0,
+          "points": 4
+        },
+        {
+          "question": "Combien vaut 1/3 + 1/4 ?",
+          "options": [
+            "2/7",
+            "1/7",
+            "5/12",
+            "7/12"
+          ],
+          "answer": 3,
+          "points": 4
+        },
+        {
+          "question": "Un réservoir est rempli aux 3/4 de sa capacité. On utilise les 2/3 de l’eau présente. Quelle fraction de la capacité totale a-t-on utilisée ?",
+          "options": [
+            "1/4",
+            "1/2",
+            "2/3",
+            "5/7"
+          ],
+          "answer": 1,
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "fa75c27b-15cc-4f7a-bcbb-8a05a7d467ae",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": "2184a844-bd2f-444c-8a86-b95cb10ce2a4",
+      "position": 1,
+      "title": "Opérations sur les nombres entiers et décimaux",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Dans l'opération 12,5 + 3,75 = 16,25, comment nomme-t-on le nombre 16,25 ?",
+          "options": [
+            "Le terme",
+            "La somme",
+            "Le produit"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Quel est le résultat de l'opération : 4,5 × 100 ?",
+          "options": [
+            "0,045",
+            "45",
+            "450"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "On effectue la soustraction : 15,6 - 8,75. Quelle écriture en colonne est correcte pour poser l'opération ?",
+          "options": [
+            "15,6 / - 8,75",
+            "15,60 / - 8,75",
+            "15,6 / - 8,750"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Le produit de 2,5 par 0,4 est égal à :",
+          "options": [
+            "1",
+            "10",
+            "0,1"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Quelle est la priorité de calcul dans l'expression : 12 + 5 × 3 - 4 ?",
+          "options": [
+            "On calcule de gauche à droite",
+            "On commence par la multiplication",
+            "On commence par l'addition"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Parmi les nombres suivants, lequel est l'opposé de -7,2 ?",
+          "options": [
+            "-7,2",
+            "7,2",
+            "0"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "On divise 14,4 par 0,12. Quel est le quotient ?",
+          "options": [
+            "12",
+            "120",
+            "1,2"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Le résultat de l'opération (-6) × (-4) est :",
+          "options": [
+            "-24",
+            "24",
+            "-10"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Dans la division euclidienne de 29 par 4, le reste est :",
+          "options": [
+            "1",
+            "7",
+            "4"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Un cordeau mesure 12,5 m. On coupe 3 morceaux de 1,2 m chacun. Quelle longueur reste-t-il ?",
+          "options": [
+            "8,9 m",
+            "9,1 m",
+            "3,6 m"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ef484c13-c308-4875-9ec2-db3e979c0d2a",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": "f642cd4f-9337-46a6-83fa-c2d35553438e",
+      "position": 1,
+      "title": "Notions de base de la géométrie dans le plan",
+      "content": "",
+      "quiz": [
+        {
+          "question": "La figure formée par deux demi-droites de même origine est :",
+          "options": [
+            "Un segment",
+            "Un angle",
+            "Une droite"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Deux droites perpendiculaires forment un angle :",
+          "options": [
+            "Aigu",
+            "Obtus",
+            "Droit"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "La somme des mesures des angles d'un triangle vaut :",
+          "options": [
+            "180°",
+            "90°",
+            "360°"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Dans tout triangle, la somme de deux côtés est :",
+          "options": [
+            "Inférieure au troisième",
+            "Supérieure au troisième",
+            "Égale au troisième"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Le diamètre d'un cercle est :",
+          "options": [
+            "La moitié du rayon",
+            "Égal au rayon",
+            "Le double du rayon"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "La médiatrice d'un segment passe par :",
+          "options": [
+            "Son milieu et est perpendiculaire",
+            "Un sommet du triangle",
+            "Le centre du cercle circonscrit"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "58a4d63c-8925-42a7-9487-85a5fe2e95a6",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": "2184a844-bd2f-444c-8a86-b95cb10ce2a4",
+      "position": 2,
+      "title": "Nombres en écriture Fractionnaire",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Dans la fraction 3/5, comment s'appelle le nombre 5 ?",
+          "options": [
+            "Numérateur",
+            "Dénominateur",
+            "Partie entière"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Comment s'écrit en chiffres « trois septièmes » ?",
+          "options": [
+            "3/7",
+            "7/3",
+            "3,7"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Comment lit-on la fraction 11/4 ?",
+          "options": [
+            "Onze quarts",
+            "Quatre onzièmes",
+            "Onze virgule quatre"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Laquelle de ces fractions est une fraction impropre ?",
+          "options": [
+            "2/9",
+            "7/7",
+            "5/8"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "La fraction 13/5 écrite en nombre mixte donne :",
+          "options": [
+            "2 3/5",
+            "3 2/5",
+            "1 8/5"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Laquelle de ces fractions est équivalente à 3/4 ?",
+          "options": [
+            "6/7",
+            "9/12",
+            "12/15"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "La forme irréductible de 18/24 est :",
+          "options": [
+            "3/4",
+            "9/12",
+            "2/3"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Comparer 5/6 et 7/8.",
+          "options": [
+            "5/6 > 7/8",
+            "5/6 < 7/8",
+            "5/6 = 7/8"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Sur une droite graduée, le point A est à la 3e graduation sur 4 entre 0 et 1. Quelle fraction représente A ?",
+          "options": [
+            "1/4",
+            "3/4",
+            "4/3"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "La fraction 7/20 écrite en nombre décimal est :",
+          "options": [
+            "0,35",
+            "0,72",
+            "3,5"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "f642cd4f-9337-46a6-83fa-c2d35553438e",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": null,
+      "position": 2,
+      "title": "Geométrie",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Quelle notation désigne le segment qui relie les points A et B ?",
+          "options": [
+            "(AB)",
+            "[AB)",
+            "[AB]",
+            "(AB]"
+          ],
+          "answer": 2,
+          "points": 4
+        },
+        {
+          "question": "Deux droites perpendiculaires se coupent en O. Quelle est la mesure de chacun des quatre angles formés ?",
+          "options": [
+            "90°",
+            "45°",
+            "60°",
+            "180°"
+          ],
+          "answer": 0,
+          "points": 4
+        },
+        {
+          "question": "Avec quelles longueurs peut-on construire un triangle non aplati ?",
+          "options": [
+            "2 cm, 3 cm et 6 cm",
+            "3 cm, 4 cm et 7 cm",
+            "1 cm, 4 cm et 6 cm",
+            "4 cm, 5 cm et 8 cm"
+          ],
+          "answer": 3,
+          "points": 4
+        },
+        {
+          "question": "Quelle droite est la médiatrice du segment [AB] ?",
+          "options": [
+            "La droite qui passe par A et B",
+            "La droite perpendiculaire à [AB] passant par son milieu",
+            "Toute droite passant par le milieu de [AB]",
+            "La droite perpendiculaire à [AB] passant par A"
+          ],
+          "answer": 1,
+          "points": 4
+        },
+        {
+          "question": "Un point M appartient à la médiatrice de [AB]. Si MA mesure 6,5 cm, combien mesure MB ?",
+          "options": [
+            "3,25 cm",
+            "13 cm",
+            "6,5 cm",
+            "On ne peut pas le savoir"
+          ],
+          "answer": 2,
+          "points": 4
+        }
+      ]
+    },
+    {
+      "id": "5062e921-a016-4e4b-8532-1a8bca95551f",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": "f642cd4f-9337-46a6-83fa-c2d35553438e",
+      "position": 2,
+      "title": "Inégalité triangulaire et médiatrice d’un segment",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Dans un triangle, la somme des longueurs de deux côtés est toujours :",
+          "options": [
+            "strictement supérieure à la longueur du troisième côté",
+            "égale à la longueur du troisième côté",
+            "inférieure à la longueur du troisième côté"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Les longueurs 3 cm, 4 cm et 8 cm peuvent-elles être les côtés d'un triangle ?",
+          "options": [
+            "Oui",
+            "Non",
+            "Cela dépend de l'angle"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Dans un triangle ABC, AB = 5 cm, AC = 7 cm. La longueur BC doit satisfaire :",
+          "options": [
+            "BC = 12 cm",
+            "BC > 12 cm",
+            "2 cm < BC < 12 cm"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "La médiatrice d'un segment est l'ensemble des points :",
+          "options": [
+            "alignés avec le milieu du segment",
+            "équidistants des extrémités du segment",
+            "à distance égale du milieu"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Si un point P appartient à la médiatrice du segment [AB], alors :",
+          "options": [
+            "PA > PB",
+            "PA < PB",
+            "PA = PB"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "c1f18671-9a93-4451-85bc-fc8173c620a8",
+      "class_id": 1,
+      "subject": "math",
+      "parent_id": "2184a844-bd2f-444c-8a86-b95cb10ce2a4",
+      "position": 3,
+      "title": "Opérations sur les nombres en écriture fractionnaire",
+      "content": "",
+      "quiz": [
+        {
+          "question": "Quelle est la forme irréductible de la fraction 18/24 ?",
+          "options": [
+            "3/4",
+            "2/3",
+            "3/5"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Calcule 2/5 + 3/10.",
+          "options": [
+            "5/15",
+            "7/10",
+            "1/2"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Calcule 5/6 - 1/3.",
+          "options": [
+            "1/3",
+            "1/2",
+            "1/6"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Calcule 3/4 × 2/5.",
+          "options": [
+            "5/12",
+            "3/10",
+            "2/5"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Divise 7/8 par 2/3.",
+          "options": [
+            "14/24",
+            "7/12",
+            "21/16"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Convertis le nombre mixte 3 2/5 en fraction impropre.",
+          "options": [
+            "17/5",
+            "15/5",
+            "13/5"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Laquelle des fractions suivantes est la plus grande ? 3/7, 4/9, 5/11.",
+          "options": [
+            "3/7",
+            "4/9",
+            "5/11"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Simplifie l'expression (2/3 + 1/6) × 3.",
+          "options": [
+            "7/6",
+            "5/2",
+            "3/2"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Résous pour x : x/4 = 3/8.",
+          "options": [
+            "3/4",
+            "6/8",
+            "3/2"
+          ],
+          "answer": 2
+        },
+        {
+          "question": "Un rectangle a une longueur de 5/2 m et une largeur de 3/4 m. Quelle est son aire ?",
+          "options": [
+            "8/15",
+            "15/8",
+            "5/6"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "step_id": "5062e921-a016-4e4b-8532-1a8bca95551f",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "name": "seance-5-inegalite-triangulaire-et-mediatrice-d-un-segment-1.pdf",
+      "path": "supports/seance-5-inegalite-triangulaire-et-mediatrice-d-un-segment-1.pdf",
+      "sha256": "2c329dcde7c496b709462efb16a2f332b72cb9156c9124a3dd9c7fcb9cd6891d"
+    },
+    {
+      "step_id": "58a4d63c-8925-42a7-9487-85a5fe2e95a6",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "name": "seance-2-nombres-en-ecriture-fractionnaire-1.pdf",
+      "path": "supports/seance-2-nombres-en-ecriture-fractionnaire-1.pdf",
+      "sha256": "6debd17081b0423e517bcb0f7fcef00bf6bb0f2f0c1fa44ff7cf0b62fe7fcf85"
+    },
+    {
+      "step_id": "6a69ab0e-aa9a-448f-bed0-58aa1f40e28c",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "name": "le-passe-compose.pdf",
+      "path": "supports/le-passe-compose.pdf",
+      "sha256": "7d0f974bdad2c84ed92c974c05f5b528fee3f8dcb9e0a876436df4f5100f762c"
+    },
+    {
+      "step_id": "c1f18671-9a93-4451-85bc-fc8173c620a8",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "name": "seance-3-operations-sur-les-nombres-en-ecriture-fractionnaire-1.pdf",
+      "path": "supports/seance-3-operations-sur-les-nombres-en-ecriture-fractionnaire-1.pdf",
+      "sha256": "cf70cee41a211d7c84ded4809c8b2d8f65e957e3d4de655df7753cf852b3dcea"
+    },
+    {
+      "step_id": "ef484c13-c308-4875-9ec2-db3e979c0d2a",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "name": "seance-4-notions-de-base-de-la-geometrie-dans-le-plan.pdf",
+      "path": "supports/seance-4-notions-de-base-de-la-geometrie-dans-le-plan.pdf",
+      "sha256": "09836b7c185ec2dc2bb60cfebfcef366023c3a09a5015ff663f985783aa68851"
+    },
+    {
+      "step_id": "fa75c27b-15cc-4f7a-bcbb-8a05a7d467ae",
+      "kind": "pdf",
+      "mime": "application/pdf",
+      "name": "seance-1-operations-sur-les-nombres-entiers-et-decimaux-1.pdf",
+      "path": "supports/seance-1-operations-sur-les-nombres-entiers-et-decimaux-1.pdf",
+      "sha256": "82e8c3a189183d031661e13e4f4368e9395343408bd40941a0e36aa50274b222"
+    },
+    {
+      "step_id": "5062e921-a016-4e4b-8532-1a8bca95551f",
+      "kind": "video",
+      "mime": "video/mp4",
+      "name": "Triangles.mp4",
+      "path": "supports/Triangles.mp4",
+      "sha256": "c1ba092d55f91bf8711bac678d3a264a7f72acfa5b4b9c45fc8c5554fa788592"
+    }
+  ]
+}

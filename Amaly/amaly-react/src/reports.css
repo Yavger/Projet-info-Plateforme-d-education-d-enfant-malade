@@ -1,0 +1,26 @@
+.report-editor {margin-block:1rem}
+.rule-row{display:grid;grid-template-columns:2fr 1fr 1fr;align-items:center;gap:1rem;border-top:2px solid;padding:.8rem 0}
+.rule-row input,.report-editor select{display:block;width:100%;min-width:0;font:inherit;border:2px solid;border-radius:.6rem;padding:.55rem;background:white;color:#201e25}
+.rule-row label{min-width:0;font-size:.9rem}
+@media(max-width:580px){.rule-row{grid-template-columns:1fr 1fr}.rule-row strong{grid-column:1/-1}}
+@media print{header,nav,button,.report-editor>form,.teacher-toolbar{display:none!important}}
+
+header .shell:has(nav button[data-page="life"]){flex-wrap:wrap;height:auto;min-height:4.5rem;padding-block:.6rem}
+header nav:has(button[data-page="life"]){flex-wrap:wrap;gap:.4rem;justify-content:center}
+@media(max-width:1200px){header nav:has(button[data-page="life"]){order:3;flex:1 0 100%;overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start}header nav button{white-space:nowrap}}
+.course-detail>.aside-box{margin-block:1rem;overflow-wrap:anywhere}
+
+@media print {
+  body:has(.printable-report) :is(body *, #root) > :not(.printable-report):not(:has(.printable-report)):not(.printable-report *) {display:none!important}
+  .printable-report {width:100%;box-shadow:none;color:#111;background:white}
+  .printable-report p {break-inside:avoid}
+}
+
+.evaluation-row{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.evaluation-row{border-top:1px solid #ccc;padding-block:1rem}
+.evaluation-row .path-quiz{width:100%}
+@media print {
+ @page{size:A4 portrait;margin:14mm}
+ .printable-report .sheet-heading {box-shadow:none;border:1px solid #333;padding:10px}
+ .printable-report thead {display:table-header-group}
+}

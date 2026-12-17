@@ -1,0 +1,51 @@
+.catalog-trail{display:flex;align-items:center;flex-wrap:wrap;gap:8px 13px;margin:0 0 20px;overflow-wrap:anywhere}
+.catalog-trail button{color:var(--purple);background:none;border:0;padding:5px 0;font-weight:750}
+.catalog-trail button:enabled:hover{text-decoration:underline}
+.catalog-trail>span{font-size:22px;color:#746d86}
+.teacher-catalog h2,.catalog-total h2{margin:0;font-size:clamp(21px,2vw,28px)}
+.catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:20px 0 40px}
+.catalog-card{display:flex;flex-direction:column;align-items:stretch;text-align:left;overflow:hidden;overflow-wrap:anywhere;color:var(--ink);background:white;border:var(--line);border-radius:18px;box-shadow:4px 5px var(--ink);padding:0;transition:transform .16s,box-shadow .16s}
+.catalog-card:hover{transform:translate(-2px,-2px);box-shadow:6px 7px var(--ink)}
+.catalog-card:active{transform:translate(2px,2px);box-shadow:2px 3px var(--ink)}
+.catalog-card:focus-visible,.catalog-trail button:focus-visible{outline:3px solid var(--purple);outline-offset:6px}
+.catalog-card>strong{font-size:21px;line-height:1.25;margin:18px 20px 12px}
+.catalog-link{margin:auto 20px 18px;display:flex;align-items:center;gap:9px;font-size:15px;font-weight:750;color:var(--purple)}
+.catalog-link span{font-size:20px}
+.catalog-art,.catalog-level{display:flex;align-items:center;justify-content:center;height:120px;border-bottom:var(--line);background-color:var(--mint)}
+.catalog-art svg{width:100%;height:90%}
+.catalog-art foreignObject{border-radius:28px;overflow:hidden;outline:3px solid var(--ink);outline-offset:-3px}
+.catalog-level{height:98px;justify-content:space-between;padding:12px 20px;background-image:radial-gradient(#2926341a 1px,transparent 1.4px);background-size:16px 16px}
+.catalog-level span{background:#fffdf6;border:2px solid var(--ink);padding:5px 12px;border-radius:30px;font-size:14px;font-weight:700}
+.catalog-card:nth-child(3n+2) .catalog-level{background-color:#ffedaf}
+.catalog-card:nth-child(3n) .catalog-level{background-color:#e5dcfa}
+.catalog-card:nth-child(4n) .catalog-level{background-color:#cdeafa}
+.catalog-card:nth-child(5n) .catalog-level{background-color:#ffdfce}
+.catalog-total{margin-right:auto}
+.catalog-total span{display:block;margin-top:5px;font-size:14px}
+.prof-space .teacher-planner .planner-tools{align-items:center}
+.teacher-planner .teacher-chapter-heading{align-items:center}
+.teacher-planner .teacher-chapter-heading .path-step{margin:0;flex-wrap:wrap}
+.teacher-planner .teacher-chapter-heading .path-step strong{flex:1 1 130px;overflow-wrap:anywhere}
+.teacher-planner .teacher-chapter-heading .path-step::after{content:"+";font-size:22px;font-weight:700}
+.teacher-planner .teacher-chapter-heading [aria-expanded=true]::after{content:"−"}
+.teacher-planner .path-step small{white-space:normal}
+.teacher-planner .teacher-lesson-row{grid-template-columns:minmax(0,1fr) auto auto}
+.teacher-planner .teacher-lesson-row .path-step{margin:0;flex-wrap:wrap;overflow-wrap:anywhere}
+.teacher-planner .teacher-lesson-row{margin-top:14px}
+@media(max-width:960px){
+ .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ .teacher-planner .teacher-lesson-row{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+ .catalog-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .catalog-card{display:grid;grid-template-columns:30% 1fr;grid-template-rows:auto auto}
+ .catalog-card>strong{margin:14px 12px 5px;font-size:17px}
+ .catalog-link{margin:auto 12px 12px;font-size:13px;gap:5px}
+ .catalog-art,.catalog-level{height:auto;min-height:100px;grid-row:1/3;border:0;border-right:var(--line);overflow:hidden}
+ .catalog-level{flex-direction:column;padding:8px 2px;justify-content:center;gap:5px}
+ .catalog-level svg{width:50px;height:46px}
+ .catalog-level span{font-size:11px;padding:3px 5px}
+ .catalog-art svg{flex:none;width:150%}
+ .teacher-planner .teacher-chapter-heading .path-step small{order:3;width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){.catalog-card{transition:none}}

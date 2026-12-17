@@ -1,0 +1,75 @@
+.school-admin{margin:30px 0 50px}.dash,.subject-grid,.class-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px}.dash>div,.subject-grid>div,.roster{padding:18px;border:var(--line);border-radius:13px;box-shadow:3px 4px var(--ink);background:white;overflow-wrap:anywhere}.dash>div{background:var(--mint)}.dash>div:nth-child(even){background:var(--lav)}.dash strong{display:block;font-size:30px}.adminbar,.roster{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:16px 0}.adminbar .primary{margin-left:auto}.adminbar input,.adminbar select{padding:12px;border:var(--line);border-radius:10px;max-width:100%;background:white}.adminbar input{flex:1}.roster>div{flex:1;min-width:150px}.school-admin small{display:block;margin-top:5px;color:#51475f}.roster .avatar{font-size:17px}.class-grid{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}.class-grid h2{margin-top:14px;overflow-wrap:anywhere}#manage{max-width:620px;max-height:90dvh}#manage fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;border:var(--line);border-radius:12px;background:var(--lav);min-width:0;padding:16px}#manage input[type=checkbox]{width:18px;height:18px;vertical-align:middle;accent-color:var(--purple);margin:0 8px 0 0}#manage select{margin-top:7px}#manage label{overflow-wrap:anywhere}#manage [role=alert]{color:#932b25}.dashboard-admin .management-account{margin-bottom:12px}@media(max-width:540px){.dash{grid-template-columns:1fr 1fr}.dash>div{padding:12px}.adminbar .primary{margin-left:0}}
+
+.primary-weight-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.7rem; }
+
+
+.school-admin .roster .text-link{font-size:.9rem}
+
+.admin-workspace header .shell{height:auto;min-height:5rem;flex-wrap:wrap;gap:1rem;padding-block:.8rem}.admin-workspace header nav{display:flex;flex-wrap:wrap;gap:.35rem}.admin-workspace header nav button{white-space:nowrap}.admin-workspace .management-account{margin-inline-start:auto}.admin-workspace .school-admin{margin:2rem auto 3rem}
+
+.admin-workspace .admin-welcome{min-height:0;grid-template-columns:1.55fr 1fr;align-items:center;background:var(--lav)}
+.admin-welcome .hero-copy{padding:clamp(22px,3vw,42px)}
+.admin-welcome .eyebrow{letter-spacing:.16em;color:#6541bc;font-size:12px;margin-bottom:14px}
+.admin-welcome h1{font-size:clamp(34px,4vw,54px);overflow-wrap:anywhere;margin-bottom:14px}
+.admin-welcome .underline{white-space:normal}
+.admin-welcome p{max-width:none;font-size:16px}
+.admin-welcome img{width:100%;max-height:292px;object-fit:contain}
+.admin-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0 32px}
+.admin-stats button{display:flex;align-items:center;text-align:left;gap:15px;padding:17px 20px;border:var(--line);box-shadow:3px 4px var(--ink);border-radius:15px;background:var(--mint);font-size:14px;font-weight:700;color:var(--ink)}
+.admin-stats button:nth-child(2){background:#ffe0d2}
+.admin-stats button:nth-child(3){background:#cceafa}
+
+.admin-stats button[aria-pressed=true],.admin-stats button:hover{transform:translate(2px,2px);box-shadow:1px 2px var(--ink)}
+.admin-stats button[aria-pressed=true]{outline:3px solid #7246cc;outline-offset:3px}
+.admin-stats strong{display:block;font-size:29px;line-height:1.15}
+.admin-stats button span:last-child{margin-left:auto;align-self:flex-start;font-size:18px}
+.admin-search input,.admin-search select{min-width:0;background:white;font:inherit;color:inherit}
+.admin-search input{flex:1 1 220px}
+.admin-search select{flex:0 1 235px}
+.school-admin .roster{padding:18px;gap:16px}
+.school-admin .roster .avatar{background:var(--yellow);border:var(--line)}
+.school-admin .roster button:last-child:not(:disabled){color:#a13037}
+.school-admin .roster button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:740px){.admin-stats{grid-template-columns:1fr}.admin-stats button{padding:12px 16px}.admin-stats strong{display:inline-block;margin-right:10px}}
+@media(max-width:720px){
+ .admin-workspace .admin-welcome{grid-template-columns:1fr}
+ .admin-welcome img{width:70%;max-height:150px;justify-self:center}
+ .admin-welcome .hero-copy{padding-bottom:5px}
+ .admin-stats{gap:12px;margin:18px 0 25px}
+ .admin-stats button{padding:12px;gap:8px;font-size:13px}
+ .admin-stats svg{width:22px;flex-shrink:0}
+ .admin-stats button span:last-child{display:none}
+ .admin-search select{flex-grow:1}
+ .school-admin .roster>div{min-width:0;flex-basis:60%}
+}
+
+.class-intro{background:var(--lav);padding:32px}
+.class-intro h2,.class-intro p{margin-bottom:14px}
+#manage .room-picker label{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;border:1px solid #bcb4cf;border-radius:10px;cursor:pointer;overflow-wrap:anywhere;min-width:0}
+#manage .room-picker svg{width:54px;height:36px;flex:none;border-radius:7px}
+#manage .room-picker input{width:16px;height:16px;flex:none;accent-color:#6541bc}
+.room-add{display:flex;gap:10px;flex-wrap:wrap}
+.room-add input{flex:1;min-width:130px}
+
+.admin-workspace .admin-welcome .hero-copy>p:last-child{margin:0}
+.directory-hero{display:flex;align-items:center;justify-content:space-between;gap:12px;background:radial-gradient(#29223f18 1px,transparent 1.4px) 0 0/18px 18px,var(--mint);border:var(--line);border-radius:18px;box-shadow:4px 5px var(--ink);padding:26px clamp(20px,3vw,42px);isolation:isolate}
+.directory-hero .eyebrow{letter-spacing:.14em;font-size:12px;color:#55349e;margin-bottom:13px}
+.directory-hero h1{font-size:clamp(35px,4vw,52px);margin-bottom:22px}
+.directory-hero svg{width:29%;max-width:290px;margin-right:3%}
+.directory-title{display:flex;gap:12px;align-items:center;margin:34px 0 14px}
+.directory-title h2{margin:0}
+.directory-title span{border:1.5px solid var(--ink);border-radius:30px;background:var(--lav);padding:4px 12px;font-size:13px;font-weight:700}
+.directory-empty{background:white;text-align:center;border:2px dashed #b9aecc;border-radius:16px;padding:30px}
+.directory-empty p{margin:0 0 10px}
+.school-admin .roster[data-role=teacher] .avatar{background:#ffe0d2}
+.school-admin .roster[data-role=parent] .avatar{background:var(--mint)}
+.school-admin .roster[data-role=admin] .avatar{background:var(--lav)}
+.school-admin .roster .chip:not(.selected){background:var(--mint)}
+@media(max-width:680px){
+ .directory-hero{position:relative;padding:24px 18px}
+ .directory-hero svg{position:absolute;width:85px;right:6px;bottom:18px;margin:0}
+ .directory-hero h1{font-size:32px;max-width:270px}
+ .directory-hero .btn{padding-inline:12px;font-size:14px}
+ .admin-workspace header nav{width:100%;justify-content:center}
+}
+@media(max-width:365px){.directory-hero svg{display:none}}

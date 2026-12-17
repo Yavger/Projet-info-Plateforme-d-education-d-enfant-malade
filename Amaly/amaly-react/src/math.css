@@ -1,0 +1,7 @@
+.math-expression.math-expression {display:inline-block;vertical-align:middle;line-height:normal;max-width:100%;overflow-x:auto;overflow-y:hidden;white-space:nowrap;unicode-bidi:isolate;padding:.13em .07em;letter-spacing:normal}
+.math-expression .katex {display:inline;font-size:1.12em;color:inherit;background:none;padding:0;border:0}
+.math-expression math {font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;math-style:normal;direction:ltr}
+.math-expression.standalone {display:block;text-align:center;padding:.5em 0;margin:.25em 0}
+.formula-preview {display:block;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;background:#f4efff;border-left:4px solid #6742c1;border-radius:8px;padding:8px 12px;margin:6px 0;font-weight:400}
+.formula-preview>b {color:#6241ab;font-size:12px;margin-right:8px}
+.path-quiz label .answer-text {min-width:0;overflow-wrap:anywhere}

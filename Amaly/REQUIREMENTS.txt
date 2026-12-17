@@ -1,0 +1,31 @@
+AMALY  |  Installation sur Windows
+
+À prévoir
+  • Un PC Windows 10 ou 11 et un navigateur récent (Edge, Chrome ou Firefox).
+  • Node.js 26 LTS recommandé. Le lanceur accepte Node.js 24 ou plus récent.
+  • Un dossier local où vous pouvez enregistrer des fichiers, par exemple Documents.
+
+Installer Node.js une seule fois
+  1. Ouvrez https://nodejs.org/fr/download
+  2. Sélectionnez Windows et téléchargez le programme d’installation .msi de Node.js 26 LTS.
+  3. Conservez les options par défaut, dont l’ajout au PATH.
+  4. Terminez l’installation et relancez Lancer-AMALY.cmd.
+
+Lancer le site
+  1. Décompressez l’archive avec « Extraire tout ».
+  2. Ouvrez Amaly et double-cliquez sur Lancer-AMALY.cmd.
+  3. Laissez la fenêtre ouverte. Utilisez les accès du fichier IDENTIFIANTS.txt.
+
+Aucune installation de MySQL, SQLite, Excel ou Visual Studio Code n’est nécessaire.
+Les composants sont inclus. Aucune commande npm n’est nécessaire pour la visite.
+Internet sert au téléchargement initial de Node.js et aux fonctions IA facultatives.
+
+Si le site ne s’ouvre pas
+  • Node.js introuvable — ouvrez une nouvelle invite de commandes et tapez node --version.
+    Une version comme v26.x.x confirme l’installation. Sinon, réinstallez Node.js avec le PATH.
+  • Navigateur fermé — copiez l’adresse affichée par le lanceur, habituellement
+    http://127.0.0.1:4273, dans la barre d’adresse. Utilisez le port indiqué.
+  • Fichier manquant — extrayez tout le ZIP dans un nouveau dossier court et accessible.
+  • Identifiant refusé — vérifiez le fichier de cette démo et les majuscules du mot de passe.
+    Les mots de passe modifiés dans l’administration remplacent les accès initiaux.
+  • Sur un PC géré, si les scripts sont bloqués, demandez l’aide du service informatique.

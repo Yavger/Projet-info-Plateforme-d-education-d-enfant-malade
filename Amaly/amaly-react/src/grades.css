@@ -1,0 +1,16 @@
+.student-tools,.grade-head,.grade-hero,.grade-row{display:flex;align-items:center;gap:10px}
+.student-tools .account,.tool-icon,.grade-head select,.grade-alert{border:1.5px solid var(--ink);border-radius:11px;background:var(--lav);padding:6px 10px}
+.tool-icon{width:44px;height:46px;position:relative}.tool-icon:nth-child(2),.grade-head select{background:white}
+.tool-icon svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool-icon b{position:absolute;right:-6px;top:-9px;border:2px solid white;background:var(--purple);color:white;border-radius:22px;min-width:23px;padding:3px;font-size:11px}
+.student-tools .avatar{font-size:14px;width:34px;height:34px}.identity{text-align:left;max-width:140px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.identity small{display:block;font-weight:400;margin-top:2px}
+.grade-hero,.grade-row,.grade-average,.grade-empty{border:var(--line);border-radius:16px;box-shadow:4px 4px var(--ink);padding:24px;background:white}
+.grade-hero,.grade-head,.grade-row{justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
+.grade-hero{background:radial-gradient(#49387418 1px,transparent 1px) 0 0/16px 16px,var(--lav);padding:32px}
+.grade-hero h1{margin:10px 0}.grade-hero p,.grade-head h2,.grade-row p{margin:0}
+.grade-average{background:var(--yellow);transform:rotate(2deg);min-width:205px}.grade-average strong{display:block;font-size:34px;margin:6px 0}.grade-average small{font-size:14px}
+.grade-page{padding-bottom:44px}.grade-head select,.grade-alert{padding:12px;max-width:100%}.grade-alert{display:block;width:100%;text-align:left;margin-top:12px;overflow-wrap:anywhere}
+.grade-row>div{flex:1;min-width:min(230px,100%);overflow-wrap:anywhere}.grade-row h3{margin:8px 0}.grade-row>strong,.grade-empty span{background:var(--mint);border:var(--line);border-radius:12px;padding:12px;font-size:21px}
+.grade-empty{text-align:center;padding:46px 18px}.grade-empty h3{margin:30px 0 10px}
+@media(max-width:1150px){header .shell{flex-wrap:wrap;height:auto;padding-block:14px;gap:14px}header nav{order:3;flex:none;width:100%;justify-content:space-between}.student-tools{margin-left:auto}}
+@media(max-width:700px){.identity{display:none}.student-tools{gap:6px}.student-tools .account{padding:4px;gap:2px}.tool-icon{width:36px;height:42px;padding:4px}header nav{flex-wrap:wrap;row-gap:5px}header nav button{padding-inline:5px;font-size:11px}.grade-hero{padding:22px}.grade-average{width:100%;transform:none}}

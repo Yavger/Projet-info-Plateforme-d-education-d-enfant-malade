@@ -1,0 +1,10 @@
+node_modules/
+amaly-local-data/
+**/cles-api.txt
+*.sqlite*
+!Amaly/contenu/livres.sqlite
+*.xlsx
+*.log
+.env
+.env.*
+dist/

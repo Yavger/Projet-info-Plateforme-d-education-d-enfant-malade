@@ -1,0 +1,23 @@
+AMALY  |  Comptes de démonstration uniquement
+
+Choisissez un rôle et recopiez les deux valeurs dans la page de connexion.
+Respectez les majuscules du mot de passe.
+
+ADMINISTRATEUR | yahya belbadaoui
+Identifiant : admin.demo
+Mot de passe : LZUU5399
+
+ÉLÈVE | Amine Anflouss
+Identifiant : eleve.demo
+Mot de passe : QNYS8646
+
+PROFESSEUR | Sanba Moad
+Identifiant : prof.demo
+Mot de passe : WWNY2118
+
+PARENT | Abdsessamad LAMZAHAR
+Identifiant : parent.demo
+Mot de passe : FKNJ8458
+
+Ces accès sont publics et réservés à la démonstration locale. Ne les réutilisez pas ailleurs.
+Ce fichier conserve les codes initiaux même après réinitialisation par l’administrateur.

@@ -1,0 +1,26 @@
+.admin-workspace .student-tools{margin-left:auto}
+.admin-workspace header nav button{padding-inline:9px}
+.notice-board{border:var(--line);border-radius:18px;box-shadow:4px 5px var(--ink);overflow:hidden;background:white}
+.board-top{display:flex;align-items:center;gap:22px;padding:24px 32px;background:radial-gradient(#29223f15 1px,transparent 1.3px) 0 0/18px 18px,#fff0b6}
+.board-top p,.notice-detail p{margin:8px 0 0}
+.board-top button{margin-left:auto;white-space:nowrap}
+.notice-board>p,.past{padding:18px 28px;margin:0}
+.past details{padding:14px 0;border-top:1px solid #ded6ea;margin-top:10px;overflow-wrap:anywhere}
+.past summary,.notice-form summary{cursor:pointer;font-weight:700}
+.past small{display:inline;margin-left:12px;font-weight:400}
+#compose,#notifications,#admin-profile{width:min(92vw,610px);max-height:90dvh;overflow:auto;text-align:left;white-space:normal}
+.notice-form{display:grid;gap:14px;margin-top:16px}
+.notice-form label,.notice-form legend{font-weight:700}
+.notice-form input:not([type=checkbox]),.notice-form textarea,.notice-form select{width:100%;min-width:0;padding:10px;border:1.5px solid var(--ink);border-radius:10px;font:inherit;font-weight:400;background:white;color:var(--ink);margin-top:6px}
+.notice-form fieldset{min-width:0;border:var(--line);border-radius:14px;padding:14px;background:#f7f3ff}
+.audience{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pick-actions,.pick-list label{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:9px 0}
+.pick-list{max-height:170px;overflow:auto}
+.pick-list label{justify-content:flex-start;cursor:pointer;overflow-wrap:anywhere;border-top:1px solid #dad3e9}
+.pick-list input{accent-color:#6843bf;width:18px;height:18px;flex:none}
+.pick-list small,#notifications small{display:block;font-weight:400;margin-top:4px}
+.notice-detail,.past p{white-space:pre-wrap;overflow-wrap:anywhere}
+.notice-detail{padding:18px;background:#fff6d7;border:var(--line);border-radius:14px;margin-top:16px}
+#notifications h2,#admin-profile h2{margin-bottom:18px}
+#notifications .grade-alert{white-space:normal}
+@media(max-width:760px){.board-top{display:grid;grid-template-columns:56px 1fr;gap:12px;padding:18px}.board-top svg{width:56px}.board-top button{grid-column:1/-1;margin:0}.audience{grid-template-columns:1fr}.admin-workspace header nav button{padding-inline:5px}.admin-workspace header .shell{gap:8px}}

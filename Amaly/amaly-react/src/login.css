@@ -1,0 +1,47 @@
+.amaly-login {
+ min-height:100vh;min-height:100dvh;display:grid;place-items:center;
+ padding:clamp(18px,4vw,64px);background:var(--cream);color:var(--ink)
+}
+.login-panel {
+ width:min(100%,1080px);min-width:0;display:grid;grid-template-columns:1.07fr 1fr;
+ background:white;border:var(--line);border-radius:24px;box-shadow:6px 7px var(--ink)
+}
+.login-art {
+ display:flex;flex-direction:column;align-items:flex-start;gap:32px;
+ background:radial-gradient(#54369a21 1px,transparent 1.3px) 0 0/18px 18px,var(--lav);
+ border-radius:22px 0 0 22px;border-right:var(--line);padding:clamp(28px,4vw,54px);min-width:0
+}
+.login-wordmark {display:flex;align-items:center;gap:8px;font-size:32px;font-weight:950;line-height:1;letter-spacing:-1.5px}
+.login-wordmark sup {font-size:14px;letter-spacing:0;align-self:flex-start}
+.login-art p {font-weight:900;font-size:clamp(32px,3.25vw,46px);line-height:1.12;letter-spacing:-.04em;margin:0}
+.login-art p span {background:linear-gradient(transparent 76%,var(--yellow) 76% 94%,transparent 94%)}
+.login-book {width:100%;height:auto;max-height:280px;object-fit:contain;margin:auto}
+.login-fields {align-self:center;padding:clamp(28px,4vw,56px);display:grid;gap:20px;min-width:0}
+.login-intro .eyebrow {color:var(--purple);font-size:12px;font-weight:850;letter-spacing:.13em}
+.login-intro h1 {font-size:clamp(30px,3.1vw,42px);letter-spacing:-.04em;margin:10px 0 12px}
+.login-fields p {margin:0;font-size:15px;line-height:1.5;color:#565063}
+.login-fields label {display:block;font-weight:700;font-size:15px}
+.login-fields input {
+ display:block;margin-top:8px;padding:13px 14px;width:100%;min-width:0;border:var(--line);
+ border-radius:11px;background:var(--cream);color:var(--ink);font-size:16px;font-weight:400
+}
+.login-fields input:focus {background:white;outline:3px solid #a589ef;outline-offset:2px}
+.login-password {position:relative}
+.login-password input {padding-right:52px}
+.login-password button {position:absolute;inset:4px 4px 4px auto;display:grid;place-items:center;width:42px;background:transparent;border:0;border-radius:8px}
+.login-password button:hover {background:var(--lav)}
+.login-fields .login-submit {width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;font-size:16px}
+.login-submit span {font-size:22px;line-height:1}
+.login-fields summary {color:#5736ae;cursor:pointer;font-size:14px;font-weight:650}
+.login-fields details p {margin-top:9px;font-size:14px}
+.login-fields [role=alert] {background:#ffebdf;border-radius:9px;padding:10px;color:#822d1d}
+@media(max-width:780px){
+ .login-panel {grid-template-columns:minmax(0,1fr);max-width:490px}
+ .login-art {position:relative;padding:22px;gap:14px;border-right:0;border-bottom:var(--line);border-radius:22px 22px 0 0}
+ .login-wordmark {font-size:24px;gap:5px}
+ .login-wordmark img {width:27px;height:27px}
+ .login-art p {font-size:clamp(17px,4.4vw,23px);width:65%}
+ .login-book {position:absolute;right:3%;width:32%;height:86%;top:7%}
+ .login-fields {padding:24px 20px;gap:17px;grid-template-columns:minmax(0,1fr)}
+ .login-fields .login-submit {padding:13px;font-size:15px}
+}

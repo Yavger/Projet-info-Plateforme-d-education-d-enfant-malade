@@ -1,0 +1,21 @@
+{
+  "name": "amaly-react",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4274 --strictPort",
+    "build": "node preparer-excel.mjs && vite build --outDir site",
+    "preview": "node lancer-amaly.mjs",
+    "start": "node lancer-amaly.mjs"
+  },
+  "dependencies": {
+    "katex": "0.19.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "xlsx-populate": "^1.21.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}

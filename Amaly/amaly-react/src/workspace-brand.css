@@ -1,0 +1,43 @@
+header.workspace-header {
+  width: 100%;
+  border-bottom: 3px solid #292634;
+}
+header .brand .brand-words {
+  color: var(--ink);
+  font-size: inherit;
+  letter-spacing: inherit;
+  line-height: 1;
+  white-space: nowrap;
+}
+header .brand-words strong {font-weight: 950}
+header .brand-words small {vertical-align: super; font-size: .42em}
+@media (max-width: 500px) {
+  header .brand .brand-words {font-size: 22px}
+  header .brand img {width: 28px; height: 28px}
+}
+
+.student-workspace {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+.student-workspace > main {flex: 1}
+.student-footer {
+  margin-top: 32px;
+  border-top: 3px solid var(--ink);
+  background: var(--cream);
+}
+.student-footer .brand .footer-words {
+  display: grid;
+  gap: 5px;
+  color: var(--ink);
+  font-size: 32px;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+.footer-words strong {font-weight: 950}
+.footer-words small {vertical-align: super}
+.student-workspace > main:not(:has(#home)) {padding-top: 24px}
+@media print {
+  .student-footer {display: none}
+}

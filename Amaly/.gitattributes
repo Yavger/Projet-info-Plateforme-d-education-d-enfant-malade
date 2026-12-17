@@ -1,0 +1,6 @@
+*.cmd text eol=crlf
+*.sqlite binary
+*.pdf binary
+*.mp4 binary
+*.br binary
+*.webp binary

@@ -1,0 +1,12 @@
+.help-form { max-width: 680px; }
+.help-select { display: grid; gap: .3rem; }
+.help-form fieldset { min-width: 0; margin: 0; padding: .8rem; border: 1px solid var(--ink); border-radius: 8px; }
+.help-form legend { padding-inline: .35rem; font-weight: 700; }
+.help-form .help-slot { margin-bottom: .7rem; }
+.help-dates { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: .65rem; }
+.help-dates > label { flex: 1 1 11rem; min-width: 0; }
+.help-dates input { min-width: 0; width: 100%; }
+.help-inbox { display: grid; gap: 1rem; }
+.help-card { margin: 0; }
+.help-card:focus { outline: 3px solid #6541bf; outline-offset: 3px; }
+.help-description { white-space: pre-wrap; overflow-wrap: anywhere; }

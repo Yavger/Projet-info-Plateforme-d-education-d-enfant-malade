@@ -1,0 +1,73 @@
+.level-welcome,.level-heading,.level-tools,.level-actions,.picker-tools {
+ display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap
+}
+.level-welcome {
+ justify-content:flex-start;gap:22px;padding:24px 30px;
+ border:var(--line);border-radius:18px;box-shadow:4px 5px var(--ink);
+ background:radial-gradient(#6344b620 1px,transparent 1px) 0 0/16px 16px,var(--lav)
+}
+.level-welcome>svg {width:82px;height:auto}
+.level-welcome h1 {font-size:clamp(30px,3.4vw,44px);margin:4px 0 0;letter-spacing:-.04em}
+.level-welcome .btn {margin-left:auto}
+.level-tools {margin:32px 0 20px}
+.level-tools h2 {display:flex;align-items:center;gap:10px;margin:0;font-size:25px}
+.level-tools h2 span {background:#ffedaf;border:var(--line);font-size:15px;border-radius:22px;padding:4px 10px}
+.level-tools label {position:relative;width:min(100%,370px)}
+.level-tools label svg {position:absolute;left:14px;top:50%;transform:translateY(-50%)}
+.level-tools input {padding:12px 12px 12px 42px;border-radius:12px;border:var(--line);background:white;width:100%;font-size:15px}
+.level-empty {text-align:center;margin-top:28px;padding:32px;background:white;border:2px dashed var(--ink);border-radius:16px}
+.level-empty h2 {margin-top:0}
+.level-deck {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.level-tile {--tone:#ccebdc;background:white;overflow-wrap:anywhere;border:var(--line);border-radius:17px;box-shadow:4px 5px var(--ink)}
+.level-tile[data-tone="1"] {--tone:#ffdfcf}
+.level-tile[data-tone="2"] {--tone:#d0ebfb}
+.level-tile[data-tone="3"] {--tone:#ffedaf}
+.level-heading {border-radius:15px 15px 0 0;border-bottom:var(--line);background:var(--tone);padding:16px 18px;flex-wrap:nowrap;min-height:100px}
+.level-heading h3 {margin:0;font-size:clamp(20px,1.7vw,25px);letter-spacing:-.03em}
+.level-heading svg {flex:none;width:60px}
+.level-counts {display:grid;grid-template-columns:1fr 1.35fr 1fr;padding:18px 9px;text-align:center;font-size:13px}
+.level-counts>div+div {border-left:1px solid #dad5e4}
+.level-counts b {display:block;font-size:23px;line-height:1.2;margin-bottom:3px}
+.level-tile details {margin:0 16px;border-block:1px solid #dad5e4}
+.level-tile summary,.level-add summary {cursor:pointer;font-weight:700;color:#51359e;padding:14px 0;font-size:15px}
+.level-tile summary {list-style:none;display:flex;align-items:center;justify-content:space-between}
+.level-tile summary::-webkit-details-marker {display:none}
+.level-tile summary:after {content:"+";font-size:20px;line-height:1}
+.level-tile details[open] summary:after {content:"−"}
+.level-tile details .text-link {margin:14px 0;font-size:14px}
+.level-tile ul {padding:0;list-style:none;margin:0;display:grid;gap:6px}
+.level-tile li {display:flex;align-items:center;gap:9px;padding:6px;font-size:14px;border-radius:9px;background:var(--cream)}
+.level-tile li.level-match {background:#ffedaf}
+.level-tile li svg {width:56px;height:auto;flex:none;border-radius:6px}
+.level-tile li small {font-size:13px;margin-top:2px}
+.level-actions {padding:16px;gap:10px}
+.level-actions .btn {background:var(--tone);padding:10px 12px;font-size:14px}
+.level-actions .text-link {font-size:14px}
+#manage:has(.room-picker) {max-width:730px;max-height:90dvh;padding:24px;background:var(--cream)}
+#manage:has(.room-picker) h2 {margin:0 38px 20px 0;font-size:27px}
+#manage:has(.room-picker) .accountform {max-width:none;margin:0;gap:16px}
+#manage .room-picker {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0;padding:14px;margin:0;background:white;border:var(--line);border-radius:14px;gap:10px}
+#manage .room-picker legend {font-weight:800;padding:0 6px}
+#manage .room-picker .picker-tools {grid-column:1/-1;font-size:14px;gap:6px;margin-bottom:4px}
+#manage .room-picker label {padding:8px;min-height:54px}
+#manage .room-picker label:has(:checked) {background:#e8dfff;border:1.5px solid var(--purple)}
+#manage .room-picker label:focus-within {outline:2px solid var(--purple);outline-offset:2px}
+#manage .room-picker input {margin:0;padding:0}
+#manage .level-add summary {padding:4px 0}
+#manage .room-add {margin-top:12px}
+#manage:has(.room-picker) .adminbar {justify-content:flex-end;margin:0}
+@media(max-width:1050px){.level-deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){
+ .level-deck{grid-template-columns:minmax(0,1fr);gap:18px}
+ .level-welcome {padding:18px;gap:12px}
+ .level-welcome>svg {width:50px}
+ .level-welcome .eyebrow {font-size:9px;letter-spacing:1px}
+ .level-welcome .btn,.level-tools label {width:100%}
+ .level-tools {margin:24px 0 16px}
+ .level-tools input {font-size:14px}
+ .level-heading {min-height:80px;padding:10px 16px}
+ #manage:has(.room-picker) {padding:16px}
+ #manage .room-picker {grid-template-columns:minmax(0,1fr);padding:9px}
+ #manage .room-picker label {min-height:44px;padding:4px 7px}
+ #manage:has(.room-picker) .adminbar .btn {flex:1}
+}

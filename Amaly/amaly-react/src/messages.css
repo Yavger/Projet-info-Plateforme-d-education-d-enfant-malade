@@ -1,0 +1,34 @@
+.mailbox{min-width:0;overflow-wrap:anywhere}
+.mailbox .book-banner{padding:16px 24px;margin:0 0 24px}
+.mailbox .book-banner h1{font-size:clamp(23px,3vw,36px)}
+.mail-grid{display:grid;grid-template-columns:minmax(235px,1fr) minmax(0,2.3fr);gap:22px;align-items:start}
+.mail-grid .aside-box{min-width:0;margin:0;padding:18px}
+.mail-grid :is(select,textarea,input){display:block;border:var(--line);border-radius:10px;background:white;font:inherit;width:100%;min-width:0;padding:11px;margin-top:7px}
+.mail-grid label{font-weight:bold}
+.mail-grid h2{font-size:20px;margin:18px 0 10px}
+.mail-threads{display:grid;gap:8px;overflow:auto;max-height:50vh;margin-top:12px}
+.mail-threads button,.mail-top,.mail-dialog form{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mail-threads button{border:2px solid var(--ink);border-radius:12px;background:var(--cream);text-align:left;padding:10px}
+.mail-threads button[aria-pressed=true]{background:var(--purple);color:white}
+.mail-threads small{display:block}
+.mail-threads strong{background:#ffe181;border-radius:24px;padding:3px 8px;color:var(--ink)}
+.mail-top{flex-wrap:wrap}
+.mail-grid > aside.aside-box > label + h2{margin-top:16px}
+.mail-top h2{margin:0}
+.mail-dialog ol{display:flex;flex-direction:column;gap:12px;height:clamp(255px,43vh,510px);overflow:auto;list-style:none;padding:16px;margin:16px 0;background:radial-gradient(#6742c719 1px,transparent 1px) 0 0/16px 16px,var(--cream);border:var(--line);border-radius:14px}
+.mail-dialog li{max-width:85%;padding:10px 14px;align-self:flex-start}
+.mail-dialog .received,.mail-dialog .sent{background:var(--lav);border:1.5px solid var(--ink);border-radius:14px 14px 14px 3px}
+.mail-dialog .sent{align-self:flex-end;background:var(--mint);border-radius:14px 14px 3px 14px}
+.mailbox .mail-dialog li p{white-space:pre-wrap;font-size:16px;color:var(--ink);margin:0 0 4px}
+.mail-dialog li small{font-size:12px}
+.mail-dialog textarea{margin:0;resize:vertical}
+.mail-dialog form button{white-space:nowrap}
+:is(.prof-space,.student-workspace,.admin-workspace) header>.shell{height:auto;min-height:84px;flex-wrap:wrap;gap:12px 18px;padding-block:12px}
+@media(max-width:760px){
+ .mail-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+ .mail-threads{max-height:155px}
+ .mail-dialog form{flex-wrap:wrap}
+ .mail-dialog form button{width:100%}
+ .mailbox .aside-box{padding:12px}
+ .mail-dialog ol{padding:8px}
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+
+*.sqlite*
+cles-api.txt
+amaly-local-data/

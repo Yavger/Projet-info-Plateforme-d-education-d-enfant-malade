@@ -1,0 +1,48 @@
+AMALY  |  Activer l’intelligence artificielle avec OpenRouter
+
+L’IA est facultative. Les cours, les PDF, la vidéo, les évaluations et les quiz déjà
+préparés fonctionnent sans clé. Aucune clé personnelle n’est fournie.
+
+1. Obtenir une clé
+   Connectez-vous sur https://openrouter.ai/settings/keys et créez une clé.
+   Copiez sa valeur complète au moment de la création. Gardez-la privée.
+
+2. Trouver le fichier
+   Lancez AMALY une première fois pour créer le fichier, puis ouvrez avec le Bloc-notes
+   Amaly\amaly-local-data\cles-api.txt
+
+3. Compléter uniquement les lignes des fonctions souhaitées
+   Collez la clé juste après le signe =, sans guillemets, sur la même ligne.
+
+   MODEL_1_API_KEY=    Assistant Amal et entraînements de l’élève
+   MODEL_2_API_KEY=    Aide à la préparation des cours du professeur
+   MODEL_3_API_KEY=    Génération des QCM par le professeur
+
+   Ne copiez pas les explications ci-dessus dans le fichier. Remplissez les lignes
+   existantes. Vous pouvez réutiliser la même clé OpenRouter sur les trois lignes
+   ou fournir une clé différente pour chaque fonction.
+
+4. Enregistrer et tester
+   Enregistrez avec Ctrl+S. Le fichier est relu à chaque demande.
+   Dans l’espace élève, ouvrez Amal et demandez « Comment additionner deux fractions ? ».
+   Pour tester la génération côté professeur, vérifiez le QCM avant de le publier.
+
+Choisir les modèles
+   Les trois lignes MODEL_1_ID, MODEL_2_ID et MODEL_3_ID utilisent openrouter/free
+   par défaut. Ce mode choisit un modèle gratuit disponible. La qualité, le délai
+   et les quotas varient. Voir https://openrouter.ai/docs/guides/routing/routers/free-router
+
+   Pour un modèle précis, copiez son identifiant depuis https://openrouter.ai/models
+   dans la ligne MODEL_n_ID correspondante. Vérifiez le tarif avant utilisation.
+   Laissez MODEL_n_PROVIDER vide pour laisser OpenRouter choisir le fournisseur.
+   Aucune clé supplémentaire du fournisseur n’est demandée.
+
+Confidentialité
+   Les demandes IA et le contexte pédagogique utile sont transmis à OpenRouter
+   et au fournisseur qui traite la demande. Utilisez uniquement des exemples fictifs.
+   Ne publiez ni cles-api.txt ni votre dossier amaly-local-data. Pour désactiver
+   une fonction, effacez la clé après le signe =, puis enregistrez le fichier.
+
+Dépannage
+   Vérifiez la connexion Internet, la ligne choisie, la validité de la clé et le quota.
+   Si le modèle est occupé, attendez ou sélectionnez un autre modèle disponible.

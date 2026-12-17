@@ -1,0 +1,25 @@
+.directory-title .excel-open{margin-left:auto;background:var(--mint)}
+.directory-title{flex-wrap:wrap}
+.roster-actions,.access-body h3,.excel-open,.roster-actions button{display:flex;align-items:center;gap:8px}
+.school-admin .roster .roster-actions{flex:0 1 auto;flex-wrap:wrap;min-width:0}
+.school-admin .roster-actions button{background:var(--lav);border:1.5px solid var(--ink);border-radius:10px;box-shadow:2px 2px var(--ink);padding:10px 12px;font-size:13px;font-weight:700}
+.school-admin .roster-actions .reset-access{background:#fff1bf}
+.school-admin .roster-actions .delete-access{background:#ffe2dd}
+.school-admin .roster-actions button:disabled{box-shadow:none}
+.school-admin .roster-actions button:enabled:hover{transform:translate(1px,1px);box-shadow:1px 1px var(--ink)}
+#school-access{width:min(94vw,880px);padding:0;max-height:90dvh;background:#fffcf4;overflow:auto}
+#school-access>.close{display:none}
+.access-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px;background:var(--lav);border-bottom:var(--line)}
+.access-top h2{font-size:23px;margin:0}
+.access-top .btn{background:white}
+.access-body{padding:22px;line-height:1.5}
+.access-grid{display:grid;grid-template-columns:1fr 1.7fr 1.4fr;margin:18px 0;background:var(--lav);border-radius:10px;overflow:hidden}
+.access-grid div{font-weight:700;overflow-wrap:anywhere;padding:12px 14px 0}
+.access-grid b,.access-grid code{display:block;background:white;margin:10px -14px 0;padding:16px 14px;font-size:16px;font-weight:500;user-select:all}
+.access-body form{display:grid;gap:12px;margin-top:16px;border-top:1px solid #ddd3ee;padding-top:16px}
+.access-body form p{font-size:14px;margin:0}
+.access-body input{display:block;width:100%;margin-top:5px;border:var(--line);border-radius:9px;padding:10px}
+.access-body button{justify-self:start}
+.access-body [role=alert]{color:#962b32}
+@media(max-width:700px){.access-grid{grid-template-columns:1fr}.access-body,.access-top{padding:14px}.access-top h2{font-size:19px}.directory-title .excel-open{margin:0}.school-admin .roster .roster-actions{flex-basis:100%}.roster-actions button{flex:auto;justify-content:center}}
+#school-access{max-width:94vw}.access-grid{grid-auto-rows:1fr}.access-grid div{display:flex;flex-direction:column}.access-grid code,.access-grid b{flex:1}
