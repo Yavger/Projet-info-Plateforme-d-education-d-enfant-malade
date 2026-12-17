@@ -4,6 +4,12 @@
 
 Amaly permet aux élèves de poursuivre leur scolarité à leur rythme pendant leurs soins. Cette démonstration locale réunit quatre espaces reliés entre eux pour découvrir le parcours d’un élève, de la publication d’un cours à la consultation du bulletin.
 
+## Documents du projet
+
+- [Présentation d’Amaly](./Documents/Projet%20Info%20AMALY.pptx) · PowerPoint, 32 diapositives
+- [Rapport du projet informatique](./Documents/0001.pdf) · PDF, 20 pages
+- [Procès-verbal de réception définitive](./Documents/CamScanner%2017-12-2026%2022.29.pdf) · PDF, 1 page
+
 ## Lancer la démonstration sous Windows
 
 1. Installez [Node.js 26 LTS](https://nodejs.org/fr/download) si nécessaire.
